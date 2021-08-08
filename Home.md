@@ -1,0 +1,3 @@
+Welcome to the Hynblock Temporary Download page : 
+https://www.mediafire.com/file/1zo13sma30x9jdr/Hypixel+SB+MnG+(2).zip/file .... This is the folder that is supposed to go in instances
+https://www.mediafire.com/file/c00dtigw38nt2gl/Hypixel+SB.zip/file ..... export profile from Curseforge... 
